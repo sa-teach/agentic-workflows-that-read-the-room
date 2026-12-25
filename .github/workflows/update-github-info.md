@@ -17,6 +17,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - https://github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -30,6 +31,7 @@ Use these sources:
 - `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://github.com
 
 Update `site/content/github-info.md` with concise, practical updates for readers and include source context when content comes from the GitHub Blog or GitHub Changelog.
 
